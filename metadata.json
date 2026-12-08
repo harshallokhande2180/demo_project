@@ -1,0 +1,6 @@
+{
+  "name": "SatVerify — Multimodal Geo-AI Early-Warning & Satellite-Verified Relief Platform",
+  "description": "End-to-end geospatial intelligence, computer vision, weather physics, and Sentinel-1 SAR / Sentinel-2 NDVI anti-fraud verification platform for hyper-local flood and heat-stress early warnings and rapid crop relief payouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
